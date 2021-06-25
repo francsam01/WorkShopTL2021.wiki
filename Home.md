@@ -2,9 +2,9 @@ Maqueta para Workshop
 
 Esta maqueta simula una infraestructura corporativa, la cual únicamente tendrá expuesto su servicio de HTTP hosteando la página: http://vulnuni.local/ 
 El esquema que se plantea es el siguiente:
-1)	El “Cliente”. Quien llevará acabó el ataque y posterior prueba de penetración 
+1)	El “Cliente”. Quien llevará acabó la prueba de penetración 
 
-2)	El Servidor Central. Es un equipo Ubuntu Server versión 20.04, el cual fungirá como nuestro Firewall; el servidor de Log Management, default Gateway para la red Itnet, así como nuestro proxy de navegación
+2)	El Servidor Central. Es un equipo Ubuntu Server versión 20.04, el cual fungirá como nuestro Firewall; el servidor de Log Management, default Gateway para la red Itnet, así como nuestro proxy de navegación.
 
 3)	Servidor Web. Otro servidor Ubuntu Linux 20.04, el cual será la víctima
 
@@ -18,7 +18,7 @@ Requerimientos Globales:
 
 1)	El equipo de cómputo debe contar con al menos 16 GB de memoria RAM, ya que se levantarán tres máquinas virtuales simultáneamente
 2)	Tener instalado Oracle VM VirtaulBox. Si no se tiene descargado, se puede obtener de la siguiente liga: https://www.virtualbox.org/wiki/Downloads. Se recomienda tener la versión más reciente instalada
-Nota: Los .OVA que se tienen en este repositorio fueron creados y probados en la versión 6.1 de VB.
+Nota: Los archivos .OVA que se tienen en este repositorio fueron creados y probados en la versión 6.1 de VB.
 3)	Tener instalado un agente de SSH para realizar algún tipo de troubleshooting. Se recomienda PuTTy, el cual se puede descargar de la siguiente liga: https://www.putty.org/
 
 Una vez instalado Oracle VM VirtualBox es necesario crear la red “itnet”. Para este paso se requiere ir a File  Preference  Network, hacer clic en el botón de agregar y posteriormente configurar la red con los siguientes parámetros:
@@ -44,7 +44,7 @@ Requerimientos:
           d.	BurpSuite
           e.	WPscan
 
-Una vez instalado, el cliente, el único requerimiento será que la interfaz de red se conecte directamente a la red “Host-only Adapter”. VirtualBox asignará un direccionamiento 192.168.56.0/24.
+Una vez instalado, el único requerimiento será que la interfaz de red se conecte directamente a la red “Host-only Adapter”. VirtualBox asignará un direccionamiento 192.168.56.0/24.
 
 ![hostadapter](https://user-images.githubusercontent.com/59263218/123468404-55ca8800-d5b7-11eb-92c2-9f95bad40bbe.png)
 
